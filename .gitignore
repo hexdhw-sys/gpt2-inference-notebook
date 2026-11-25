@@ -1,0 +1,5 @@
+model/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.notebook-check/
